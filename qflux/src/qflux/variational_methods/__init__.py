@@ -1,2 +1,0 @@
-# initialization
-from . import qmad
